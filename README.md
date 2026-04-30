@@ -694,6 +694,8 @@ Use these hashtags in search to filter out the tools
 - [Skybox AI](https://skybox.blockadelabs.com/) - 360° virtual world panorama generation. ``
 - [Upscayl](https://upscayl.org/) - Open-source image resolution amplifier. `#free`
 - [WHEE](https://www.whee.com/) - Meitu Inc. one-stop visual creative service. `#free`
+- [Nano Banana Pro](https://nanobananapro.pics) - Powered by the latest NanoBanana Pro model for state-of-the-art AI image generation. `#freemium`
+- [Idio AI (GPT Image 2)](https://gpt-image2.pics) - High-performance AI image generator with 4K quality, precise text rendering, and built-in prompt templates. `#freemium`
 
 **[⬆️ Back to Top](#table-of-contents)**
 
